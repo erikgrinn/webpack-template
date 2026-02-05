@@ -6,11 +6,15 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "webpack --config webpack.prod.js",
-    "dev": "webpack serve --config webpack.dev.js",
+    "build-config": "webpack",
+    "dev": "webpack serve",
+    "dev-config": "webpack serve --config webpack.dev.js",
     "deploy-gh": "git subtree push --prefix dist origin gh-pages",
     "commit-dist": "git add --force dist && git commit -m 'Initial dist subtree commit'",
     "delete-dist": "rm -rf dist",
-    "delete-gh": "git push origin --delete gh-pages"
+    "delete-gh": "git push origin --delete gh-pages",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "keywords": [],
   "author": "",
@@ -25,6 +29,7 @@
     "webpack-dev-server": "^5.0.4"
   },
   "dependencies": {
-    "date-fns": "^3.6.0"
+    "date-fns": "^3.6.0",
+    "gh-pages": "^6.3.0"
   }
 }
