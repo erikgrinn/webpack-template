@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "webpack --config webpack.prod.js",
-    "build-config": "webpack",
+    "build": "webpack",
+    "build-config": "webpack --config webpack.prod.js",
     "dev": "webpack serve",
     "dev-config": "webpack serve --config webpack.dev.js",
     "deploy-gh": "git subtree push --prefix dist origin gh-pages",
